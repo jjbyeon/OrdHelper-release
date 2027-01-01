@@ -1,7 +1,7 @@
 {
-  "version": "1.5.1",
-  "url": "https://github.com/jjbyeon/OrdHelper-release/raw/main/OrdHelper-1.5.1-win-x64.zip",
-  "size": 57741963,
-  "sha256": "d71cb3c2e8245e9107efc3227b0eaef595d34bd5f21aaaebece217f939808789",
-  "notes": "변질·해금 전 유닛·분해 반영, 조합 명령어 버튼(채팅 자동 입력은 켤 때만), 레일리(희귀) 없이도 추천"
+  "version": "1.6.1",
+  "url": "https://github.com/jjbyeon/OrdHelper-release/raw/main/OrdHelper-1.6.1-win-x64.zip",
+  "size": 57758621,
+  "sha256": "1c3e46e4d52c59bd12c4fb78f7d4f1b18c8ee8f218fa4e265361eb063f9effcf",
+  "notes": "남은 재료와 덱 구성을 아이콘 트리로 표시, 아이콘을 누르면 만드는 방법과 게임의 조합 버튼 위치 안내"
 }
