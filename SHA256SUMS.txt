@@ -1,2 +1,2 @@
-1c3e46e4d52c59bd12c4fb78f7d4f1b18c8ee8f218fa4e265361eb063f9effcf  OrdHelper-1.6.1-win-x64.zip
 89e0dfcfdce01e390d9fa354895c4b8e3376b7c436a67b83ff6532641baa2834  OrdHelper-1.8.0-win-x64.zip
+5508e53b8dbfa5176a8889e27de30d8491e2deea2c5ba3189f5c9f24ac7e7abe  OrdHelper-1.8.1-win-x64.zip

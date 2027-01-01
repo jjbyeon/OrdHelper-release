@@ -1,7 +1,7 @@
 {
-  "version": "1.8.0",
-  "url": "https://github.com/jjbyeon/OrdHelper-release/raw/main/OrdHelper-1.8.0-win-x64.zip",
-  "size": 57749201,
-  "sha256": "89e0dfcfdce01e390d9fa354895c4b8e3376b7c436a67b83ff6532641baa2834",
-  "notes": "라운드·난이도·오로성 표시, 물딜·마딜과 등급을 상자로 고르기, HUD 크기·불투명도 조절, 워크래프트가 켜지면 읽기와 HUD 자동 켜기(읽기에 동의한 경우, 설정에서 끌 수 있음)"
+  "version": "1.8.1",
+  "url": "https://github.com/jjbyeon/OrdHelper-release/raw/main/OrdHelper-1.8.1-win-x64.zip",
+  "size": 57752393,
+  "sha256": "5508e53b8dbfa5176a8889e27de30d8491e2deea2c5ba3189f5c9f24ac7e7abe",
+  "notes": "스턴, 이감, 방깎 합계와 아이템 칸을 켜고 끄기, 한 번에 보일 추천 수 1~5개, 신비함처럼 추천에서 빠진 유닛도 그림으로 표시, 등급과 딜 구분 상자 자리 바꿈"
 }
