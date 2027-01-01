@@ -1,7 +1,7 @@
 {
-  "version": "1.2.0",
-  "url": "https://github.com/jjbyeon/OrdHelper-release/raw/main/OrdHelper-1.2.0-win-x64.zip",
-  "size": 57724721,
-  "sha256": "06f6cc166c8002b3f4e3d8cec31cc6f06faff544428051372b1de8dd1f4cf3e8",
-  "notes": "자동 업데이트와 새 아이콘"
+  "version": "1.5.1",
+  "url": "https://github.com/jjbyeon/OrdHelper-release/raw/main/OrdHelper-1.5.1-win-x64.zip",
+  "size": 57741963,
+  "sha256": "d71cb3c2e8245e9107efc3227b0eaef595d34bd5f21aaaebece217f939808789",
+  "notes": "변질·해금 전 유닛·분해 반영, 조합 명령어 버튼(채팅 자동 입력은 켤 때만), 레일리(희귀) 없이도 추천"
 }
