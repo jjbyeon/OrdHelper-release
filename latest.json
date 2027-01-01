@@ -1,7 +1,7 @@
 {
-  "version": "1.8.1",
-  "url": "https://github.com/jjbyeon/OrdHelper-release/raw/main/OrdHelper-1.8.1-win-x64.zip",
-  "size": 57752393,
-  "sha256": "5508e53b8dbfa5176a8889e27de30d8491e2deea2c5ba3189f5c9f24ac7e7abe",
-  "notes": "스턴, 이감, 방깎 합계와 아이템 칸을 켜고 끄기, 한 번에 보일 추천 수 1~5개, 신비함처럼 추천에서 빠진 유닛도 그림으로 표시, 등급과 딜 구분 상자 자리 바꿈"
+  "version": "1.8.3",
+  "url": "https://github.com/jjbyeon/OrdHelper-release/raw/main/OrdHelper-1.8.3-win-x64.zip",
+  "size": 57766363,
+  "sha256": "da91323fe1e6ae09d312c493cd68a89c4166d11598514f5e584acc18cd8d53d0",
+  "notes": "이감과 방깎을 맵 2.334 수치로 수정, HUD 추천에 이름 검색창, 초월 야마토와 베가펑크는 항상 추천, 아이템 칸에 흑도 슈스이와 그림 추가"
 }
