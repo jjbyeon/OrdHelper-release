@@ -4,7 +4,7 @@
 
 ## 내려받기
 
-**[OrdHelper-1.8.3-win-x64.zip 받기](https://github.com/jjbyeon/OrdHelper-release/raw/main/OrdHelper-1.8.3-win-x64.zip)** (약 60MB, 64비트 Windows)
+**[OrdHelper-1.8.4-win-x64.zip 받기](https://github.com/jjbyeon/OrdHelper-release/raw/main/OrdHelper-1.8.4-win-x64.zip)** (약 60MB, 64비트 Windows)
 
 1. 압축을 모두 풉니다. `OrdHelper.exe`와 `data` 폴더가 같은 위치에 있어야 합니다.
 2. `OrdHelper.exe`를 실행합니다. .NET을 따로 설치할 필요는 없습니다.
@@ -41,7 +41,7 @@
 
 ## 자료 출처
 
-- 조합식, 유닛 그림, 이감과 방깎 수치: 원랜디 2.334 맵(ORDR)
+- 조합식, 유닛 그림, 이감과 방깎 수치: 원랜디 2.334 맵(ORDR). 랜덤 전용 유닛의 그림은 맵의 3D 모델로 그렸습니다.
 - 나머지 능력치와 설명: [ORD_JHelper](https://github.com/passedjina-star/ORD_JHelper) 0.3.18에 들어 있던 자료
 
 자료의 권리는 각 제작자에게 있습니다. 이 저장소는 그 자료를 다시 배포할 권리를 주지 않습니다.

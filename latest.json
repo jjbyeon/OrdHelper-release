@@ -1,7 +1,7 @@
 {
-  "version": "1.8.3",
-  "url": "https://github.com/jjbyeon/OrdHelper-release/raw/main/OrdHelper-1.8.3-win-x64.zip",
-  "size": 57766363,
-  "sha256": "da91323fe1e6ae09d312c493cd68a89c4166d11598514f5e584acc18cd8d53d0",
-  "notes": "이감과 방깎을 맵 2.334 수치로 수정, HUD 추천에 이름 검색창, 초월 야마토와 베가펑크는 항상 추천, 아이템 칸에 흑도 슈스이와 그림 추가"
+  "version": "1.8.4",
+  "url": "https://github.com/jjbyeon/OrdHelper-release/raw/main/OrdHelper-1.8.4-win-x64.zip",
+  "size": 57942255,
+  "sha256": "dc538a5df690ca24dd1da8084887ee15eb8bf362c90c79362a72d3d210a657af",
+  "notes": "아이템 목록의 중복을 없애고 네 가지로 정리, 아이템으로 만드는 유닛도 부족한 재료가 적은 순서로 추천, 랜덤 유닛 그림 추가"
 }
