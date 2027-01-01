@@ -4,7 +4,7 @@
 
 ## 내려받기
 
-**[OrdHelper-1.1.1-win-x64.zip 받기](https://github.com/jjbyeon/OrdHelper-release/raw/main/OrdHelper-1.1.1-win-x64.zip)** (약 60MB, 64비트 Windows)
+**[OrdHelper-1.2.0-win-x64.zip 받기](https://github.com/jjbyeon/OrdHelper-release/raw/main/OrdHelper-1.2.0-win-x64.zip)** (약 60MB, 64비트 Windows)
 
 1. 압축을 모두 풉니다. `OrdHelper.exe`와 `data` 폴더가 같은 위치에 있어야 합니다.
 2. `OrdHelper.exe`를 실행합니다. .NET을 따로 설치할 필요는 없습니다.
@@ -16,6 +16,7 @@
 - 지금 패에서 부족한 재료가 적은 유닛을 등급별로 추천합니다.
 - 목표 유닛의 부족한 재료와 조합 순서, 쓰고 남는 패를 보여줍니다.
 - 여러 유닛을 덱에 담으면 그 재료를 뺀 나머지 패로 추천합니다.
+- 새 버전이 나오면 알려주고, 누르면 받아서 바꾼 뒤 다시 켭니다(1.2.0부터). 인터넷은 이때만 쓰고, 패나 기록은 보내지 않습니다.
 - 게임 위에 띄우는 HUD가 있습니다. 게임은 창 모드나 테두리 없는 창 모드여야 합니다.
 
 자세한 사용법은 압축 안의 `먼저읽기.txt`에 있습니다.
